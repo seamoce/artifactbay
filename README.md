@@ -78,7 +78,7 @@ sequenceDiagram
 ### Install (one command)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/sim186/artifactbay/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/seamoce/artifactbay/main/install.sh | sh
 ```
 
 Starts the stack from prebuilt images with freshly generated secrets, installs the
@@ -143,11 +143,11 @@ docker compose -p artifactbay-full -f docker-compose.full.yml down -v
 ```
 
 ### Self-Hosting From Prebuilt Images (no source checkout)
-Every tagged release publishes multi-arch (amd64 + arm64) images to GHCR — `ghcr.io/sim186/artifactbay-backend` and `-web`. `install.sh --server-only` does all of the following for you; the manual version:
+Every tagged release publishes multi-arch (amd64 + arm64) images to GHCR — `ghcr.io/seamoce/artifactbay-backend` and `-web`. `install.sh --server-only` does all of the following for you; the manual version:
 ```bash
 # Grab the standalone compose file + env template
-curl -O https://raw.githubusercontent.com/sim186/artifactbay/main/docker-compose.deploy.yml
-curl -O https://raw.githubusercontent.com/sim186/artifactbay/main/.env.deploy.example
+curl -O https://raw.githubusercontent.com/seamoce/artifactbay/main/docker-compose.deploy.yml
+curl -O https://raw.githubusercontent.com/seamoce/artifactbay/main/.env.deploy.example
 
 # Fill in secrets (the compose file refuses to start until they're set)
 mv .env.deploy.example .env && $EDITOR .env
@@ -183,7 +183,7 @@ For a fast inner-loop dev experience with hot-reloading:
 Configure **once per machine**, not once per project. The installer does this for you:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/sim186/artifactbay/main/install.sh | \
+curl -fsSL https://raw.githubusercontent.com/seamoce/artifactbay/main/install.sh | \
   sh -s -- --client-only --url https://artifacts.example.com --key ab_...
 ```
 

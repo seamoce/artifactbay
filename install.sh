@@ -2,7 +2,7 @@
 # ArtifactBay installer — one command, from nothing to a running instance your
 # agents can push to.
 #
-#   curl -fsSL https://raw.githubusercontent.com/sim186/artifactbay/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/seamoce/artifactbay/main/install.sh | sh
 #
 # What it does, in order:
 #   1. server  — writes ~/artifactbay/{docker-compose.deploy.yml,.env} with freshly

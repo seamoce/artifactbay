@@ -22,7 +22,7 @@ The installer does all three steps below — copies the engine to
 registers the MCP server with Claude Code:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/sim186/artifactbay/main/install.sh | \
+curl -fsSL https://raw.githubusercontent.com/seamoce/artifactbay/main/install.sh | \
   sh -s -- --client-only --url https://artifacts.example.com --key ab_...
 ```
 
