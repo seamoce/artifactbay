@@ -19,7 +19,7 @@
 # install is upgraded in place.
 set -eu
 
-REPO="sim186/artifactbay"
+REPO="seamoce/artifactbay"
 REF="${ARTIFACTBAY_REF:-main}"
 RAW="https://raw.githubusercontent.com/${REPO}"
 
